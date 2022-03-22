@@ -1,5 +1,5 @@
 ================  ============================================================
-List Type         Examples (syntax in the `text source <cheatsheet.txt>`_)
+function block     Codesys
 ================  ============================================================
 Bullet list       * items begin with "-", "+", or "*"
 Enumerated list   1. items use any variation of "1.", "A)", and "(i)"
