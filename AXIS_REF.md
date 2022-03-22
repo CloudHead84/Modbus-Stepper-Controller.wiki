@@ -4,6 +4,7 @@ All motion control function blocks communicate via this structure between each o
 
 
 
-![image](https://user-images.githubusercontent.com/101837284/159591055-fff66ec8-9a69-430c-84e5-9cc4fc0368a8.png)
+![image](https://user-images.githubusercontent.com/101837284/159591443-3a530245-dc90-461b-a093-5fa6228e55c2.png)
+
 
 
