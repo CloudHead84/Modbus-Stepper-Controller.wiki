@@ -1,0 +1,1 @@
+This function block brings an axis from state errorblock to state standstill by resetting (acknowledging) all errors. Both errors of the drive and software errors are reset.
