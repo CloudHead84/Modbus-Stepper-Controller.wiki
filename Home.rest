@@ -11,4 +11,6 @@ function block    Codesys implemented  OpenPLC implemented
 MC_AxisModbus     Yes                  No
 MC_Power          Yes                  No
 MC_Reset          Yes                  No
+MC_Stop           Yes                  No
+MC_MoveVelocity   No                   No
 ================  ===================  ===================
