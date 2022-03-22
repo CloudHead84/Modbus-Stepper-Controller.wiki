@@ -2,4 +2,5 @@
 function block    Codesys implemented  OpenPLC implemented
 ================  ===================  ===================
 MC_Power          Yes                  No
+Test
 ================  ===================  ===================
