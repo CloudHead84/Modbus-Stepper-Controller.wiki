@@ -1,5 +1,5 @@
-The structure REF_AXIS is meant to create an "axis object" for every stepper motor connected to the stepper controller.
-All motion control function blocks communicate via this structure between each other and the hardware IOs.
+The structure AXIS_REF is meant to create an "axis object" for every stepper motor connected to the stepper controller.
+All motion control function blocks communicate via this structure between each other and the dedicated hardware IOs (modbus register)
 
 
 
