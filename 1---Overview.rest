@@ -13,4 +13,11 @@ MC_Power          Yes                  No
 MC_Reset          Yes                  No
 MC_Stop           Yes                  No
 MC_MoveVelocity   No                   No
+MC_MoveRelative   No                   No
+MC_MoveAbsolute   No                   No
+MC_Home           No                   No
+MC_Jog            No                   No
+MC_SetPosition    No                   No
+MC_ReadActualPosition No               No
+SMC_VirtualAxis   No                   No
 ================  ===================  ===================
