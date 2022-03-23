@@ -9,7 +9,7 @@ Here you can check the actual progress of the function block implementation.
 function block         Codesys implemented  OpenPLC implemented  firmware support
 =====================  ===================  ===================  ================
 MC_AxisModbus          Yes                  No                   Yes
-MC_Power               Yes                  No                   Yes
+MC_Power               Yes                  Yes                  Yes
 MC_Reset               Yes                  No                   No
 MC_Stop                Yes                  No                   Yes
 MC_MoveVelocity        No                   No                   Yes
