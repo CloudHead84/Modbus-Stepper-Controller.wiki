@@ -5,19 +5,19 @@ Welcome to the Modbus-Stepper-Controller wiki!
 
 Here you can check the actual progress of the function block implementation.
 
-=====================  ===================  ===================
-function block         Codesys implemented  OpenPLC implemented
-=====================  ===================  ===================
-MC_AxisModbus          Yes                  No
-MC_Power               Yes                  No
-MC_Reset               Yes                  No
-MC_Stop                Yes                  No
-MC_MoveVelocity        No                   No
-MC_MoveRelative        No                   No
-MC_MoveAbsolute        No                   No
-MC_Home                No                   No
-MC_Jog                 No                   No
-MC_SetPosition         No                   No
-MC_ReadActualPosition  No                   No
-SMC_VirtualAxis        No                   No
-=====================  ===================  ===================
+=====================  ===================  ===================  ================
+function block         Codesys implemented  OpenPLC implemented  firmware support
+=====================  ===================  ===================  ================
+MC_AxisModbus          Yes                  No                   Yes
+MC_Power               Yes                  No                   Yes
+MC_Reset               Yes                  No                   No
+MC_Stop                Yes                  No                   Yes
+MC_MoveVelocity        No                   No                   Yes
+MC_MoveRelative        No                   No                   No
+MC_MoveAbsolute        No                   No                   No
+MC_Home                No                   No                   No
+MC_Jog                 No                   No                   No
+MC_SetPosition         No                   No                   No
+MC_ReadActualPosition  No                   No                   Yes
+SMC_VirtualAxis        No                   No                   -
+=====================  ===================  ===================  ================
