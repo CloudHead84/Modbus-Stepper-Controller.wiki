@@ -1,1 +1,4 @@
 Its execution will cause the axis to perform the “search home” sequence. The details of this sequence are manufacturer dependent and can be set by the axis parameters. The Position input is used to set the absolute position when a reference signal is detected. The function block terminates with standstill.
+
+
+![image](https://user-images.githubusercontent.com/101837284/187318965-4bc9ff71-10f6-4329-88df-f0474444fc5f.png)
