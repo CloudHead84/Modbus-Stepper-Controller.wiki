@@ -5,6 +5,8 @@ Welcome to the Modbus-Stepper-Controller wiki!
 
 Here you can check the actual progress of the function block implementation.
 
+Max Stepper Supported: 1
+
 =====================  ===================  ===================  ================
 function block         Codesys implemented  OpenPLC implemented  firmware support
 =====================  ===================  ===================  ================
@@ -14,10 +16,11 @@ MC_Reset               Yes                  No                   Yes
 MC_Stop                Yes                  No                   Yes
 MC_MoveVelocity        Yes                  No                   Yes
 MC_MoveRelative        Yes                  No                   Yes
-MC_MoveAbsolute        Yes                  No                   No
-MC_Home                Yes                  No                   No
+MC_MoveAbsolute        Yes                  No                   Yes
+MC_Home                Yes                  No                   Yes
 MC_Jog                 No                   No                   No
 MC_SetPosition         No                   No                   No
 MC_ReadActualPosition  Yes                  No                   Yes
+MC_ReadActualVelocity  Yes                  No                   Yes
 SMC_VirtualAxis        No                   No                   -
 =====================  ===================  ===================  ================
