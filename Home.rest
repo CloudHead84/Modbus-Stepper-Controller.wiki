@@ -10,17 +10,17 @@ Max Stepper Supported: 4
 =====================  ===================  ===================  ================
 function block         Codesys implemented  OpenPLC implemented  firmware support
 =====================  ===================  ===================  ================
-MC_AxisModbus          Yes                  No                   Yes
+MC_AxisModbus          Yes                  Yes                  Yes
 MC_Power               Yes                  Yes                  Yes
-MC_Reset               Yes                  No                   Yes
-MC_Stop                Yes                  No                   Yes
-MC_MoveVelocity        Yes                  No                   Yes
-MC_MoveRelative        Yes                  No                   Yes
-MC_MoveAbsolute        Yes                  No                   Yes
-MC_Home                Yes                  No                   Yes
+MC_Reset               Yes                  Yes                  Yes
+MC_Stop                Yes                  Yes                  Yes
+MC_MoveVelocity        Yes                  Yes                  Yes
+MC_MoveRelative        Yes                  Yes                  Yes
+MC_MoveAbsolute        Yes                  Yes                  Yes
+MC_Home                Yes                  Yes                  Yes
 MC_Jog                 No                   No                   No
 MC_SetPosition         No                   No                   No
-MC_ReadActualPosition  Yes                  No                   Yes
-MC_ReadActualVelocity  Yes                  No                   Yes
+MC_ReadActualPosition  Yes                  Yes                  Yes
+MC_ReadActualVelocity  Yes                  Yes                  Yes
 SMC_VirtualAxis        No                   No                   -
 =====================  ===================  ===================  ================
